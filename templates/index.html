@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart City Issue Reporting</title>
+    <style>
+        body {
+            background-color: #121212;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .container {
+            width: 400px;
+            margin: 80px auto;
+            padding: 25px;
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Smart City Issue Reporting</h2>
+
+    <form method="POST">
+        <input type="text" name="city" placeholder="City" required>
+        <input type="text" name="area" placeholder="Area" required>
+        <input type="text" name="street" placeholder="Street" required>
+
+        <select name="issue" required>
+            <option value="">Select Issue</option>
+            <option>Garbage Overflow</option>
+            <option>Pothole</option>
+            <option>Water Leakage</option>
+            <option>Street Light Not Working</option>
+        </select>
+
+        <input type="email" name="email" placeholder="Enter your Email" required>
+
+        <button type="submit">Submit Issue</button>
+    </form>
+</div>
+
+</body>
+</html>
